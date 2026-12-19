@@ -30,6 +30,14 @@ nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
 nav a{color:#fff;text-decoration:none;border:1px solid #3f6f93;border-radius:999px;padding:9px 16px;min-height:44px;display:inline-flex;align-items:center}
 nav a:hover{background:#0d3d66}
 nav a[aria-current=page]{background:#fff;color:var(--sea);border-color:#fff;font-weight:600}
+@media(max-width:640px){
+ header{padding:14px 0 14px}
+ header img{width:170px;margin:0 0 2px -6px}
+ header p{display:none}
+ nav{flex-wrap:nowrap;gap:6px;margin-top:10px}
+ nav a{flex:1;justify-content:center;padding:8px 6px;font-size:15px;white-space:nowrap}
+ section{padding:20px 0!important}
+}
 </style>
 <header>
   <div class="wrap">
