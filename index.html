@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Float Reset companion</title>
+<meta name="claude:search" content="A free companion app for readers of the book Float Reset. Readers choose one of three flotation programs and a start date to see this week's floats and nightly practice, follow guided breathing and body-scan routines with a timer, and search answers to common questions about floating. Calm deep-teal design, like a program planner and a guided relaxation app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f7f8,#011a30);--card:light-dark(#ffffff,#062b4d);--ink:light-dark(#0b2236,#e8f4f6);--soft:light-dark(#4a6275,#9fb8c8);--sea:light-dark(#022645,#022645);--sea2:light-dark(#e3f4f1,#0d3354);--acc:#2fd9e6;--line:light-dark(#d3e3ea,#173f63)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+button,input{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sea);color:#eaf6f4;padding:26px 0 30px}
+header img{display:block;width:min(360px,80%);height:auto;margin:0 0 6px -10px}
+header h1{margin:0}
+header p{margin:8px 0 0;color:#bfe9e4;max-width:60ch}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+nav a{color:#fff;text-decoration:none;border:1px solid #3f6f93;border-radius:999px;padding:9px 16px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:#0d3d66}
+</style>
+<header>
+  <div class="wrap">
+    <h1><img src="data:image/webp;base64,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" alt="Float Reset" width="900" height="450"></h1>
+    <p>Your program, week by week, the guided routines for tonight, and quick answers to the questions you might have. A free companion to the book by Helen Mercer.</p>
+    <nav><a href="#program">My program</a><a href="#tonight">Tonight</a><a href="#questions">Questions</a></nav>
+  </div>
+</header>
+
+<style>
+section{padding:34px 0}
+section h2{font-size:clamp(26px,4vw,34px);margin-bottom:6px}
+.lead{color:var(--soft);margin:0 0 18px;max-width:62ch}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.seg button{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:14px;text-align:left;min-height:44px}
+.seg button b{display:block;font-size:17px}
+.seg button span{color:var(--soft);font-size:14px}
+.seg button[aria-pressed=true]{border-color:var(--sea);background:var(--sea2)}
+@media(max-width:640px){.seg{grid-template-columns:minmax(0,1fr)}}
+.datebar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0}
+.datebar label{font-weight:600}
+.datebar input{font-size:16px;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:44px}
+.now{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px}
+@media(max-width:720px){.now{grid-template-columns:minmax(0,1fr)}}
+.wk{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1;color:#0b5d8a}
+:root[data-theme=dark] .wk{color:#b2f5e2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .wk{color:#b2f5e2}}
+.phase{display:inline-block;margin:10px 0 6px;background:var(--acc);color:#022645;font-weight:600;border-radius:999px;padding:3px 12px;font-size:14px}
+.now h3{font-size:20px;margin:14px 0 6px}
+.now p{margin:0 0 10px}
+.floats{display:flex;gap:8px;margin:6px 0 12px}
+.dot{width:34px;height:34px;border-radius:50%;border:3px solid var(--sea);display:grid;place-items:center;font-size:13px;font-weight:600}
+.dot.on{background:var(--sea);color:#fff}
+.muted{color:var(--soft);font-size:14px}
+.timeline{display:grid;gap:6px;margin-top:22px}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.bar{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.pill{border-radius:8px;padding:6px 10px;background:var(--sea2);color:var(--ink)}
+.row.cur .pill{outline:2px solid var(--acc)}
+.row.cur>span{font-weight:700;color:var(--acc)}
+.copy{margin-top:16px;background:none;border:2px solid var(--sea);color:var(--ink);border-radius:10px;padding:10px 16px;min-height:44px}
+:root[data-theme=dark] .copy{border-color:#b2f5e2}
+</style>
+<section id="program">
+  <div class="wrap">
+    <h2>My program</h2>
+    <p class="lead">Choose the program you're following and the day you start. You'll see where you are, and what this week asks of you.</p>
+    <div class="seg" id="progs" role="group" aria-label="Program"></div>
+    <div class="datebar">
+      <label for="start">Start date</label>
+      <input type="date" id="start">
+      <span class="muted" id="startNote"></span>
+    </div>
+    <div class="now" id="now"></div>
+    <div class="timeline" id="timeline" aria-label="Week by week"></div>
+    <button class="copy" id="copy">Copy my schedule</button>
+    <span class="muted" id="copied" role="status"></span>
+  </div>
+</section>
+
+<style>
+#tonight{background:var(--sea);color:#eaf6f4}
+#tonight h2{color:#fff}
+#tonight .lead{color:#bfe9e4}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{background:transparent;color:#fff;border:1px solid #3f6f93;border-radius:999px;padding:9px 16px;min-height:44px}
+.tabs button[aria-selected=true]{background:#fff;color:var(--sea);border-color:#fff}
+.player{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center}
+@media(max-width:720px){.player{grid-template-columns:minmax(0,1fr)}}
+.stage{aspect-ratio:1;max-width:340px;width:100%;margin:0 auto;position:relative;display:grid;place-items:center}
+.ring{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#b2f5e2,#1a8fb0 70%);transform:scale(.55);transition:transform 4s ease-in-out;box-shadow:0 0 60px rgba(46,217,230,.35)}
+#fig{position:absolute;left:4%;right:4%;top:50%;width:92%;height:auto;transform:translateY(-50%)}
+#fig .p{fill:rgba(255,255,255,.18);stroke:rgba(255,255,255,.55);stroke-width:2;transition:fill .8s}
+#fig .p.on{fill:#b2f5e2;stroke:#fff}
+.stage.scan .ring{opacity:.35}
+.stage.scan .cue{align-self:start;margin-top:2%;font-size:20px}
+.stage.scan .ring{transform:scale(.8)!important}
+.cue{position:relative;font-family:Fraunces,Georgia,serif;font-size:26px;color:#fff;text-align:center;padding:0 20px}
+.steps{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}
+.steps li{padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.07);color:#d6eef0}
+.steps li.cur{background:#fff;color:var(--sea);font-weight:600;box-shadow:0 0 0 3px var(--acc)}
+.nowstep{margin:0 0 10px;font-weight:600;color:var(--acc);min-height:1.5em}
+.steps li.done{opacity:.55}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ctrl button{border:0;border-radius:12px;padding:12px 20px;min-height:44px;font-weight:600}
+.go{background:var(--acc);color:#022645}
+.stop{background:rgba(255,255,255,.15);color:#fff}
+.clock{font-variant-numeric:tabular-nums;color:#bfe9e4}
+.note{color:#bfe9e4;font-size:14px;margin:14px 0 0;max-width:52ch}
+</style>
+<section id="tonight">
+  <div class="wrap">
+    <h2>Tonight</h2>
+    <p class="lead">Press start, put the phone down where you can glance at it, and follow the circle. Breathe in as it grows, out as it shrinks.</p>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="player">
+      <div class="stage"><div class="ring" id="ring"></div>
+        <svg id="fig" viewBox="0 0 300 140" style="display:none" aria-hidden="true">
+          <g class="p" data-i="0"><rect x="18" y="50" width="116" height="17" rx="8"/><rect x="18" y="73" width="116" height="17" rx="8"/></g>
+          <g class="p" data-i="1"><rect x="124" y="46" width="42" height="48" rx="18"/></g>
+          <g class="p" data-i="2"><rect x="156" y="42" width="66" height="56" rx="24"/></g>
+          <g class="p" data-i="3"><rect x="150" y="24" width="72" height="13" rx="6"/><rect x="150" y="103" width="72" height="13" rx="6"/></g>
+          <g class="p" data-i="4"><rect x="218" y="50" width="20" height="40" rx="8"/></g>
+          <g class="p" data-i="5"><circle cx="260" cy="70" r="22"/></g>
+        </svg>
+        <div class="cue" id="cue">Ready when you are</div></div>
+      <div>
+        <h3 id="rTitle" style="font-size:24px;color:#fff;margin-bottom:6px"></h3>
+        <p id="rIntro" style="margin:0 0 14px;color:#d6eef0"></p>
+        <p class="nowstep" id="nowStep" aria-live="polite"></p>
+        <ol class="steps" id="steps"></ol>
+        <div class="ctrl"><button class="go" id="go">Start</button><button class="stop" id="stop">Stop</button><span class="clock" id="clock"></span></div>
+        <p class="note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.search{width:100%;font-size:16px;padding:14px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);margin-bottom:16px;min-height:44px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+summary{padding:16px 18px;font-weight:600;cursor:pointer;min-height:44px;list-style-position:outside}
+details p{margin:0;padding:0 18px 16px;color:var(--ink)}
+details p+p{padding-top:0}
+.none{color:var(--soft)}
+footer{padding:26px 0 40px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer b{color:var(--ink);letter-spacing:.04em}
+</style>
+<section id="questions">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <p class="lead">The answers from the book, in one place. Type a word to find yours.</p>
+    <input class="search" id="q" type="search" placeholder="Try: claustrophobia, ears, swim, asleep…" aria-label="Search the questions">
+    <div id="faq"></div>
+    <p class="none" id="none" hidden>No answer matches that word. Try another, or browse the list.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><b>ARTELA</b> · Helen Mercer · Copyright © 2027 Helen Mercer. All rights reserved.</div>
+</footer>
+
+<script>
+{
+const P={
+ reset:{name:'Float Reset',sub:'12 weeks · 15 floats · for most readers',weeks:12,night:'Bedtime cue every night once you reach Phase 3, and keep your fixed wake time.',
+  w:n=>n<=3?{ph:'Phase 1 · Downshift',f:2,len:'60 min',d:'Two floats, at least two days apart. Late afternoon or early evening, a few hours before bed.',home:'Keep your fixed wake time, every day.'}
+   :n==4?{ph:'Phase 2 · Integrate',f:0,len:'',d:'No floats this week. The pause is part of the method.',home:'Every evening, 20 minutes of quiet in the dark, with an eye mask and earplugs and long out-breaths.'}
+   :n<=7?{ph:'Phase 3 · Bring the calm to bed',f:2,len:'60 min',d:'Two floats a week. Once you feel deeply relaxed in the tank, do your bedtime cue three times.',home:'Every night in bed, lights off: the same bedtime cue, three times. Then let it go.'}
+   :{ph:'Phase 4 · Consolidate',f:[8,10,12].includes(n)?1:0,len:'60 min',d:[8,10,12].includes(n)?'A maintenance float this week.':'No float this week. Home practice only.',home:'Bedtime cue every night, one home routine on most evenings, bright mornings and dim evenings.'+(n==8||n==12?' This week, notice how you sleep now compared with when you started.':'')}},
+ short:{name:'45-Minute Float',sub:'8 weeks · 8 floats · for busy people',weeks:8,
+  w:n=>({ph:'Week '+n+' of 8',f:1,len:n<=2?'60 min':'45 min',d:(n<=2?'One 60-minute float, so you have time to settle in.':'One 45-minute float, on your usual day.'),home:'The 5-minute bedtime routine, every night.',seen:['Many people notice how calm they feel afterward.','Many people settle faster in the tank.','Sleep often comes more easily on float nights.','Notice whether you fall asleep faster.','The bedtime cue starts to feel automatic.','Easier sleep on other nights too.','Often, fewer night wake-ups.','Compare your nights with week 1.'][n-1]})},
+ rec:{name:'Float Recovery',sub:'16 weeks · 19 floats · for burnout',weeks:16,
+  w:n=>n<=4?{ph:'Phase 1 · Rest',f:1,len:'45–60 min',d:'One float, same day and time. No goal: you go, you float, you go home. Leave the lid open if you like.',home:'Nothing to practice yet. Rest.'}
+   :n<=10?{ph:'Phase 2 · Rebuild',f:2,len:'45–60 min',d:'Two floats, at least two days apart.',home:n<=6?'New habit: a fixed wake-up time, every day.':n<=8?'New habit: the bedtime cue, in the tank and every night in bed.':'New habit: one home routine on evenings without a float.'}
+   :{ph:'Phase 3 · Sustain',f:[12,14,16].includes(n)?1:0,len:'45–60 min',d:[12,14,16].includes(n)?'A float this week: your recovery appointment.':'No float this week.',home:'Keep your fixed wake time, your bedtime cue and a home routine on most evenings.'}}
+};
+const R={
+ dropin:{t:'Drop-In breathing',i:'About three minutes, at the start of a float or in bed.',note:'If your head starts to spin, stop for a moment, breathe normally, and start again a little later.',
+  s:[{l:'Three long sighs',sec:36,b:[3,1,8],cue:['Breathe in','A little more','Let it all out']},{l:'Straw breathing',sec:120,b:[4,0,8],cue:['In through your nose','','Out through pursed lips']},{l:'Let go of the breath',sec:30,cue:'Let your breath find its own rhythm'},{l:'Rest',sec:20,cue:'Nothing to do now'}]},
+ cue:{t:'Bedtime cue',i:'About one minute, every night, once the lights are off.',note:'Then let it go. You are not trying to fall asleep.',
+  s:[{l:'Slow breath in, long breath out, hands falling open',sec:42,b:[4,0,10],cue:['Slow breath in','','Out, and let your hands fall open','Long breath out']},{l:'Let it go',sec:15,cue:'That’s all'}]},
+ scan:{t:'Body scan',i:'About four minutes, in bed or in the tank. From your feet up to your face.',note:'If your mind wanders, simply go back to the last part of your body you remember.',
+  s:[['Feet and legs','Let them go still and heavy'],['Hips and lower back','Let them sink'],['Belly and chest','Feel the breath move there'],['Hands and arms','Let your fingers uncurl'],['Shoulders and neck','Let your shoulders drop'],['Face','Jaw, eyes, forehead: soften'],['Whole body','Heavy and supported. Stay there']].map(([l,c])=>({l,sec:35,cue:c}))},
+ routine:{t:'5-minute bedtime routine',i:'The nightly routine of the 45-Minute Float.',note:'If you’re awake and frustrated after a while, read a few calm pages of a paper book, then try again.',
+  s:[{l:'Bedtime cue, three times',sec:42,b:[4,0,10],cue:['Slow breath in','','Out, and let your hands fall open','Long breath out']},{l:'Straw breathing',sec:120,b:[4,0,8],cue:['In through your nose','','Out through pursed lips']},{l:'Let go of the breath',sec:120,cue:'Just breathe. You’re resting'}]}
+};
+const F=[
+ ['Do I need to know how to swim?','No. The water is shallow, about 10 to 12 inches (25–30 cm), and so dense with salt that it holds you up on its own. You can’t sink, and you can sit up at any moment.'],
+ ['I’m claustrophobic. Can I still float?','Yes, and you stay in control. Ask for an open format when you book: a pod whose lid opens at the touch of a button, a cabin you can leave open, or a large open pool. Keep the lid or door open and a soft light on for your first sessions. Nothing is locked.'],
+ ['Pod, cabin or pool: which tank should I choose?','A pod is comfortable and reassuring, ideal for a first float or if you’re nervous. A cabin gives more room and a real feeling of floating in nothing. A large round pool takes you furthest, with no walls within reach. No one type is better: start in a pod if you’re unsure.'],
+ ['Can I fall asleep in the tank?','Yes, and it’s safe. The water is so dense that your face stays above the surface. The worst that usually happens is waking up with a little salt at the corner of your eye or mouth.'],
+ ['What if salt gets in my eyes?','Stay calm, sit up slowly and rinse with the fresh-water spray bottle. Know where it is before the lights go off, and never touch your face with wet hands.'],
+ ['Do I need earplugs?','Yes. They keep salt water out of your ear canals. Push them in firmly with dry fingers before you get in, and rinse your ears with fresh water afterward.'],
+ ['When shouldn’t I float?','Not with a stomach bug, open wounds, a skin infection or bad sunburn, right after shaving or waxing, with a fresh tattoo or piercing, right after hair dye or fake tan, or under the influence of alcohol or drugs.'],
+ ['Music or silence?','Silence for most of the session works best. Soft music at the start can help you settle in your first floats, and music at the end is a gentle signal to come back.'],
+ ['My mind wouldn’t stop. Did I fail?','There’s no such thing as a failed float. The first minutes are often restless, and many people need two or three sessions before they fully relax. Pick one position, do the Drop-In breathing, then the body scan.'],
+ ['Why two showers?','The first gets you ready and keeps the water clean. The second, the most important, rinses off the salt, which would otherwise dry into a white film on your skin and in your hair.'],
+ ['Can I drive home afterward?','Some people feel drowsy or slow after a float, so it’s easier not to drive yourself. Arrange a ride, a taxi or public transportation.'],
+ ['What time of day should I float?','Late afternoon or early evening, a few hours before bed. If you feel wide awake at bedtime, float a little earlier; if you feel sleepy too early, a little later.'],
+ ['I train. When should I float?','After training, not before: after a float you’ll feel heavy and slow. Keep hard workouts away from bedtime when you can.'],
+ ['I can’t sleep and I’m getting frustrated. What now?','Stop trying. Switch on a dim lamp and read a few calm pages of a paper book, no screens. When your eyes start to close, turn off the light and do your bedtime cue again.'],
+ ['There’s no float center near me.','Take a home float once or twice a week: a warm Epsom bath, then darkness and the body scan. On the other evenings, choose one home routine.'],
+ ['Is floating safe?','It’s one of the gentlest practices you can try. Over decades of studies, people tolerated it well. The usual complaints are minor: salt stinging a small cut or your eyes, or feeling a little slow and dreamy afterward.']
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let store={};try{store=JSON.parse(localStorage.getItem('fr-companion')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('fr-companion',JSON.stringify(store))}catch(e){}};
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=d=>d.toLocaleDateString(undefined,{month:'short',day:'numeric'});
+let prog=store.prog||'reset';
+if(!$('start').value)$('start').value=store.start||iso(today());
+
+function drawProgs(){$('progs').innerHTML=Object.entries(P).map(([k,p])=>`<button aria-pressed="${k==prog}" data-k="${k}"><b>${p.name}</b><span>${p.sub}</span></button>`).join('')}
+function week(){const s=parse($('start').value||iso(today()));return Math.floor((today()-s)/864e5/7)+1}
+function draw(){
+ const p=P[prog],n=week(),s=parse($('start').value||iso(today()));
+ const cur=Math.min(Math.max(n,1),p.weeks),w=p.w(cur);
+ $('startNote').textContent=n<1?'Starts in '+Math.ceil((s-today())/864e5)+' days':n>p.weeks?'Program complete. Well done.':'';
+ const label=n<1?'Starting soon':n>p.weeks?'After the program':'Week '+cur;
+ $('now').innerHTML=`<div><div class="wk">${label}</div><span class="phase">${esc(w.ph)}</span>
+  <h3>Floats this week</h3><div class="floats">${w.f?Array.from({length:w.f},(_,i)=>`<span class="dot on">${i+1}</span>`).join(''):'<span class="muted">No float this week</span>'}</div>
+  <p>${esc(w.d)}${w.len&&w.f?' <span class="muted">('+w.len+')</span>':''}</p></div>
+  <div><h3>At home</h3><p>${esc(w.home)}</p>${w.seen?`<h3>What many people notice</h3><p>${esc(w.seen)}</p>`:''}
+  ${n>p.weeks?'<h3>From now on</h3><p>Keep your bedtime cue every night, and a float every few weeks to maintain the effect.</p>':''}</div>`;
+ $('timeline').innerHTML=Array.from({length:p.weeks},(_,i)=>{const k=i+1,x=p.w(k),d=new Date(s);d.setDate(d.getDate()+i*7);
+  return `<div class="row${k==n?' cur':''}"><span>W${k} · ${fmt(d)}</span><div class="bar"><span class="pill">${x.f?x.f+' float'+(x.f>1?'s':''):'Home only'} · ${esc(x.ph.replace(/^Phase \d · /,''))}</span></div></div>`}).join('');
+ store.prog=prog;store.start=$('start').value;save();
+}
+$('progs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;prog=b.dataset.k;drawProgs();draw()});
+$('start').addEventListener('change',draw);
+$('copy').addEventListener('click',async()=>{const p=P[prog],s=parse($('start').value);const t=[p.name+', starting '+s.toDateString()].concat(Array.from({length:p.weeks},(_,i)=>{const x=p.w(i+1),d=new Date(s);d.setDate(d.getDate()+i*7);return 'Week '+(i+1)+' ('+d.toDateString()+'): '+(x.f?x.f+' float(s)':'no float')+'. '+x.d+' At home: '+x.home})).join('\n');
+ try{await navigator.clipboard.writeText(t);$('copied').textContent=' Copied. Paste it into your notes or calendar.'}catch(e){$('copied').textContent=' Copy is not available here.'}});
+
+let rk='dropin',timer=null,t0=0,si=0;
+function drawTabs(){$('tabs').innerHTML=Object.entries(R).map(([k,r])=>`<button role="tab" aria-selected="${k==rk}" data-k="${k}">${r.t}</button>`).join('')}
+const s0=s=>s.l;
+function lit(i){document.querySelectorAll('#fig .p').forEach(g=>g.classList.toggle('on',i===6||+g.dataset.i===i))}
+function drawR(){const r=R[rk];const sc=rk=='scan';$('fig').style.display=sc?'block':'none';document.querySelector('.stage').classList.toggle('scan',sc);if(!timer)lit(-1);$('rTitle').textContent=r.t;$('rIntro').textContent=r.i;$('rNote').textContent=r.note;
+ $('steps').innerHTML=r.s.map((s,i)=>`<li class="${timer?(i<si?'done':i==si?'cur':''):''}">${esc(s.l)}</li>`).join('');}
+function stop(){clearInterval(timer);timer=null;$('nowStep').textContent='';$('ring').style.transform='scale(.55)';$('cue').textContent='Ready when you are';$('clock').textContent='';$('go').textContent='Start';drawR()}
+function tick(){const r=R[rk],el=(Date.now()-t0)/1000;let acc=0,i=0;for(;i<r.s.length;i++){if(el<acc+r.s[i].sec)break;acc+=r.s[i].sec}
+ if(i>=r.s.length){stop();$('cue').textContent='Done. Rest now.';return}
+ if(i!=si){si=i;drawR()}
+ if(rk=='scan')lit(i);
+ $('nowStep').textContent='Step '+(i+1)+' of '+r.s.length+': '+s0(r.s[i]);
+ const s=r.s[i],into=el-acc,left=Math.ceil(r.s.reduce((a,x)=>a+x.sec,0)-el);
+ $('clock').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')+' left';
+ if(s.b){const [a,h,o]=s.b,c=into%(a+h+o),ring=$('ring');
+  if(c<a){ring.style.transitionDuration=a+'s';ring.style.transform='scale(1)';$('cue').textContent=s.cue[0]}
+  else if(c<a+h){$('cue').textContent=s.cue[1]||s.cue[0]}
+  else{ring.style.transitionDuration=o+'s';ring.style.transform='scale(.55)';$('cue').textContent=(s.cue[3]&&into>=a+h+o)?s.cue[3]:s.cue[2]}}
+ else{const ring=$('ring');ring.style.transitionDuration='6s';ring.style.transform='scale(.75)';$('cue').textContent=s.cue}}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rk=b.dataset.k;stop();drawTabs();drawR()});
+$('go').addEventListener('click',()=>{if(timer)return;si=0;t0=Date.now();$('go').textContent='Running';timer=setInterval(tick,250);drawR();tick()});
+$('stop').addEventListener('click',stop);
+
+function drawF(){const q=$('q').value.trim().toLowerCase();const hits=F.filter(([a,b])=>!q||(a+' '+b).toLowerCase().includes(q));
+ $('faq').innerHTML=hits.map(([a,b])=>`<details${q&&hits.length<4?' open':''}><summary>${esc(a)}</summary><p>${esc(b)}</p></details>`).join('');$('none').hidden=hits.length>0}
+$('q').addEventListener('input',drawF);
+
+drawProgs();draw();drawTabs();drawR();drawF();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
